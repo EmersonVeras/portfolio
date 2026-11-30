@@ -190,7 +190,7 @@ function App() {
       <nav aria-label="Main navigation">
         <a href="#journey">THE JOURNEY</a>
         <a href="#about">ABOUT</a>
-        <a className="nav-cta" href="#experience">EXPLORE MY WORK <span>↗</span></a>
+        <a className="nav-cta" href="#contact">GET IN TOUCH <span>↗</span></a>
       </nav>
     </header>
 
@@ -282,6 +282,10 @@ function App() {
       <section className="about section-wrap" id="about">
         <div className="about-intro"><div className="eyebrow"><span className="section-number">03 /</span> BEHIND THE PIXELS</div><h2>A bit more<br /><em>about me.</em></h2><p>I’m a full-stack engineer with a soft spot for backend systems, cloud infrastructure, and making complex things feel simple.</p></div>
         <div className="about-grid"><div className="about-item"><span>✳</span><h3>THE TOOLKIT</h3><p>Python · Go · GCP · Terraform · Docker · Django · FastAPI · PostgreSQL · MongoDB</p></div><div className="about-item"><span>⌘</span><h3>THE FOUNDATION</h3><p>Studying Mechatronics Engineering at IFCE, Brazil. Always curious, always learning.</p></div><div className="about-item"><span>◎</span><h3>THE LANGUAGES</h3><p>Portuguese (native), English (advanced), and Spanish (basic communication).</p></div></div>
+      </section>
+      <section className="contact section-wrap" id="contact">
+        <h2>Get in touch</h2>
+        <p><a href="mailto:emersonveras.dev@gmail.com">emersonveras.dev@gmail.com</a> <span>·</span> <a href="https://www.linkedin.com/in/emerson-veras/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
       </section>
     </main>
     <footer><span className="footer-brand">E<span>.</span>V</span><p>THANKS FOR STOPPING BY <span>✳</span><br /><small>BUILT WITH CURIOSITY & A LITTLE PIXEL MAGIC.</small></p><a href="#top">BACK TO TOP ↑</a></footer>
