@@ -14,7 +14,7 @@ export type Experience = {
   metricLabel: string;
 };
 
-export const experiences: Experience[] = [
+const chronologicalExperiences: Experience[] = [
   {
     id: 'sangati',
     company: 'Sangati Berga',
@@ -110,3 +110,6 @@ export const experiences: Experience[] = [
     metricLabel: 'UPLOADS PROCESSED',
   },
 ];
+
+// Newest first: recent roles are the most relevant, so the journey starts with them.
+export const experiences: Experience[] = [...chronologicalExperiences].reverse();
